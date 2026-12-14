@@ -1,0 +1,28 @@
+﻿{
+  "name": "Osteria Al 16",
+  "tagline": "Cucina romana nel cuore di Monti",
+  "address": "Via del Boschetto, 16, 00184 Roma RM",
+  "phone": "+39 06 482 2025",
+  "phone_display": "06 482 2025",
+  "email_public": "osterial16@gmail.com",
+  "maps_place_url": "https://www.google.com/maps/place/?q=place_id:ChIJBU4-A65hLxMR5F6-31IKyG4",
+  "maps_review_url": "https://www.google.com/maps/search/?api=1&query=Osteria+Al+16+Via+del+Boschetto+16+Roma",
+  "maps_embed_url": "https://www.google.com/maps?q=Osteria+Al+16+Via+del+Boschetto+16+Roma&output=embed",
+  "facebook_url": "https://www.facebook.com/OSTERIA-AL-16-296591133710653/",
+  "hours_note": "Orari da confermare con il locale.",
+  "hours": [
+    {"day": "Lunedì", "time": "17:00 – 23:00"},
+    {"day": "Martedì", "time": "18:30 – 23:00"},
+    {"day": "Mercoledì", "time": "Chiuso (da confermare)"},
+    {"day": "Giovedì", "time": "17:00 – 23:00"},
+    {"day": "Venerdì", "time": "17:00 – 00:30"},
+    {"day": "Sabato", "time": "17:00 – 23:00"},
+    {"day": "Domenica", "time": "13:00 – 23:00"}
+  ],
+  "payment_link": "https://buy.stripe.com/INSERISCI-LINK-PAGAMENTO",
+  "payment_label": "Richiedi il sito completo",
+  "contact_cta": "WhatsApp Business: +39 333 000 0000",
+  "whatsapp_business": "https://wa.me/393330000000?text=Ciao%2C%20vorrei%20attivare%20il%20sito%20completo%20per%20Osteria%20Al%2016",
+  "goatcounter_url": "https://INSERISCI-CODICE.goatcounter.com/count",
+  "preview_banner": "Anteprima demo — non è il sito ufficiale di Osteria Al 16"
+}
